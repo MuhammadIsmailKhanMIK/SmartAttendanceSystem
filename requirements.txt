@@ -1,0 +1,48 @@
+# Face Recognition System - Requirements
+# Core Framework
+flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.6
+flask-jwt-extended==4.6.0
+flask-bcrypt==1.0.1
+
+# Database
+pymysql==1.1.0
+mysql-connector-python==8.2.0
+sqlalchemy==2.0.23
+flask-sqlalchemy==3.1.1
+
+# Face Recognition & Computer Vision
+opencv-python==4.8.1.78
+numpy>=1.19.0,<1.24.0  # Python 3.8 compatible
+insightface==0.7.3
+onnxruntime==1.16.3
+
+# Image Processing
+Pillow==10.1.0
+
+# Real-time Updates
+python-socketio==5.10.0
+eventlet==0.33.3
+gevent==23.9.1
+gevent-websocket==0.10.1
+
+# Configuration
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+schedule==1.2.1
+python-dateutil==2.8.2
+
+# Security
+argon2-cffi==23.1.0
+cryptography==41.0.7
+
+# Logging
+colorlog==6.8.0
+
+# Optional GPU Support (uncomment if using GPU)
+# onnxruntime-gpu==1.16.3
+
